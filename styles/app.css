@@ -212,7 +212,7 @@ body {
 }
 
 
-/* Header */
+/* Header - navbar*/
 
 .header__top {
     display: flex;
@@ -240,7 +240,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-width: 11.5rem;
+    min-width: 12rem;
 }
 
 .login__button {
@@ -249,7 +249,7 @@ body {
     text-decoration: none;
     background-color: #4E342E;
     border-radius: 3rem;
-    padding: 0.6rem 1.4rem;
+    padding: 0.8rem 1.5rem;
 }
 
 .signup__button {
@@ -258,7 +258,7 @@ body {
     text-decoration: none;
     border: 1px solid #4E342E;
     border-radius: 3rem;
-    padding: 0.6rem 1.2rem;
+    padding: 0.8rem 1.3rem;
 }
 
 .login__button span,
@@ -305,7 +305,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    min-width: 20rem;
+    min-width: 18rem;
 }
 
 .header__search__box {
@@ -314,14 +314,20 @@ body {
     background-color: #C4BBB9;
     padding: 0.5rem 1rem;
     border-radius: 2rem;
-    max-width: 15rem;
+    max-width: 13rem;
     gap: 0.3rem;
+    transition: transform 0.3s ease;
+}
+
+.header__search__box:focus-within {
+    box-shadow: 0 0.5rem 0.5rem rgba(180, 180, 180, 0.3);
+    transform: scale(1.01);
 }
 
 .search__box__icon {
     width: 1.5rem;
     height: 1.5rem;
-    transition: transform .3s ease, filter .3s ease;
+    transition: transform 0.3s ease, filter 0.3s ease;
 }
 
 a:hover .search__box__icon {
@@ -339,6 +345,119 @@ a:hover .search__box__icon {
     font-size: 0.85rem;
 }
 
+
+/* header - main content */
+
+.header__bottom {
+    padding: 5rem 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chocolate__peace:nth-child(1) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 15rem;
+}
+
+.chocolate__peace:nth-child(2) {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 15rem;
+}
+
+.chocolate__peace:nth-child(2) img{
+    width: 16rem;
+}
+
+.chocolate__gallery {
+    display: grid;
+    grid-template-columns: repeat(7, 8rem);
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    min-height: 30rem;
+}
+
+.gallery-item {
+    --move-y: 0rem;
+    position: relative;
+    filter: brightness(0.5);
+    transform: translateY(var(--move-y));
+    transition: 
+        transform 0.5s ease, 
+        filter 0.3s ease;
+}
+.gallery-item:hover {
+    transform: translateY(calc(var(--move-y) - 1rem));
+}
+.gallery-item.active {
+    filter: brightness(1) drop-shadow(0 0.5rem 1rem rgba(3, 3, 3, 0.8));
+}
+
+.gallery-item:nth-child(1) {
+    --move-y: 1rem;
+    z-index: 1;
+}
+.gallery-item:nth-child(2) {
+    --move-y: -1rem;
+    z-index: 2;
+}
+.gallery-item:nth-child(3) {
+    --move-y: -3rem;
+    z-index: 3;
+}
+.gallery-item:nth-child(4) {
+    --move-y: -5rem;
+    z-index: 4;
+}
+.gallery-item:nth-child(5) {
+    --move-y: -3rem;
+    z-index: 3;
+}
+.gallery-item:nth-child(6) {
+    --move-y: -1rem;
+    z-index: 2;
+}
+.gallery-item:nth-child(7) {
+    --move-y: 1rem;
+    z-index: 1;
+}
+
+.gallery-item_images {
+    object-fit: cover;
+}
+
+.chocolate-info-wrapper {
+}
+
+.chocolate-info {
+}
+
+.previous-item {
+}
+
+.pre-icon {
+}
+
+.chocolate-info-boxes {
+}
+
+.info-box {
+}
+
+.next-item {
+}
+
+.nxt-icon {
+}
+
+.info-pointer {
+}
 
 
 
