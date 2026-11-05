@@ -580,6 +580,52 @@ a:hover .search__box__icon {
 
 
 
+/* main content - header */
+
+
+.main__navbar {
+    width: 100%;
+    background-color: #D8C8B8;
+    padding: 2rem;
+}
+
+.category {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6rem;
+}
+
+.category__item {
+    list-style: none;
+}
+
+.category__item__link {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.product__cat__img {
+    background-color: #FAF1E5;
+    border-radius: 1.3rem;
+}
+
+.category__product__name {
+    font-size: 1rem;
+    color: #100A09;
+    margin-top: 1.8rem;
+}
+
+
+
+
+
+
+
+
 
 
 
