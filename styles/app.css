@@ -8,6 +8,12 @@
 
 @font-face {
     font-family: "Poppins";
+    src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Poppins";
     src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
     font-weight: 600;
 }
@@ -703,7 +709,171 @@ a:hover .search__box__icon {
 /* offers section */
 
 
+.offers__section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1C1209;
+    border-radius: 1.2rem;
+    padding: 3rem 1rem;
+    gap: 1.5rem;
+    margin: 3rem 0;
+    width: 100%;
+}
 
+.offers__info {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.logo-offers {
+    width: 4.12rem;
+    height: 3rem;
+    margin-left: 0.6rem;
+}
+
+.title-offers {
+    color: #FAF1E5;
+    font-size: 2.2rem;
+    font-weight: 600;
+    width: 15.5rem;
+    margin: 0;
+}
+
+.time-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.digit-wrapper {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #FAF1E5;
+    border-radius: 0.5rem;
+    display: flex;
+}
+
+.digit-separator {
+    color: #FAF1E5;
+}
+
+#remain__offer__hours {
+    color: #1C1209;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: auto;
+}
+
+#remain__offer__minutes {
+    color: #1C1209;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: auto;
+}
+
+#remain__offer__seconds {
+    color: #1C1209;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: auto;
+}
+
+.view-more-content {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 1rem 0.6rem 0.8rem;
+    gap: 0.6rem;
+}
+
+.more-offers {
+    font-size: 0.9rem;
+    color: #F5F5F5;
+}
+
+.offers__container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    overflow: hidden;
+}
+
+.offer__products__items {
+    position: relative;
+    width: 19rem;
+    height: 28rem;
+    background-color: #E8DED5;
+    border-radius: 1rem;
+    padding: 1rem 1.5rem 1.5rem 1rem;
+}
+
+.offer__percent {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    background-color: #462D16;
+    color: #F5F5F5;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    border-radius: 0.5rem;
+}
+
+.offer__img__product {
+    margin: 1.65rem;
+} 
+
+.offer__item__info {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.offer__item__title {
+    font-size: 1.2rem;
+    color: #1C1209;
+    margin: 0;
+}
+
+.offer__item__prices {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.offer__prices {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0 0.4rem;
+}
+
+.pre__price {
+    position: relative;
+    font-size: 0.8rem;
+    color: #8B8B8B;
+}
+.pre__price::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background-color: #8B8B8B;
+    top: 50%;
+    transform: rotate(-10deg);
+    left: 0;
+}
+
+.current__price {
+    font-size: 1.1rem;
+    color: #B83232;
+}
+
+.shop-cart-icon {
+    padding: 0.5rem;
+    transform: scale(1.1);
+}
 
 
 
