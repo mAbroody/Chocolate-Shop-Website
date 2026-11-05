@@ -3,6 +3,13 @@
 @font-face {
     font-family: "Poppins";
     src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-SemiBold.ttf") format("truetype");
+    font-weight: 600;
 }
 
 
@@ -354,6 +361,7 @@ a:hover .search__box__icon {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
 }
 
 .chocolate__peace:nth-child(1) {
@@ -433,31 +441,145 @@ a:hover .search__box__icon {
 }
 
 .chocolate-info-wrapper {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .chocolate-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0 3rem;
+    margin-top: -4rem;
 }
 
-.previous-item {
-}
-
-.pre-icon {
+.infobox__viewport {
+    width: min(90vw, 80rem);
+    overflow: hidden;
+    padding: 2rem 0;
+    box-sizing: border-box;
 }
 
 .chocolate-info-boxes {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    gap: 2rem;
+    transform: translateX(-47rem);
 }
 
 .info-box {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 15rem;
+    background-color: #1C1209;
+    opacity: 40%;
+    margin: 0 1.5rem;
+    border-radius: 10rem;
+    padding: 2.5rem;
+    gap: 0.5rem;
+    flex: 0 0 22rem;
+    box-sizing: border-box;
+    margin: 0;
 }
 
-.next-item {
+.info-box:nth-child(4) {
+    opacity: 1;
+    flex-basis: 30rem;
+    min-height: 18.75rem;
+    box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
 }
 
-.nxt-icon {
+.info-box:nth-child(4) .chocolate-name {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
 }
 
-.info-pointer {
+.info-box:nth-child(4) .chocolate-price {
+    font-size: 1.75rem;
 }
+
+.info-box:nth-child(4) .chocolate-score {
+    min-width: 6.5rem;
+}
+
+.chocolate-name {
+    font-size: 1rem;
+    color: #E8DED5;
+    margin: 0;
+}
+
+.chocolate-price {
+    font-size: 1rem;
+    color: #E8DED5;
+    margin: 0;
+}
+
+.chocolate-score {
+    background-color: #D1D1D1;
+    min-width: 4.8rem;
+    min-height: 2.5rem;
+    border-radius: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.score {
+    color: #080808;
+}
+
+.icon-star {
+    fill: #DBAB5B;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.add-to-cart-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C5AC95;
+    padding: 0.6rem 1.5rem 0.6rem 1rem;
+    border-radius: 3rem;
+    gap: 0.5rem;
+}
+
+.add-to-cart-text {
+    color: #080808;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.9rem;
+}
+
+.indicators {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: -0.5rem auto;
+}
+
+.indicator {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 1rem;
+    background-color: #C5AC95;
+    transition: all 0.3s ease;
+}
+
+.indicator:nth-child(4) {
+    width: 2rem;
+    background-color: #B29172;
+}
+
+
+
 
 
 
