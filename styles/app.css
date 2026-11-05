@@ -876,6 +876,134 @@ a:hover .search__box__icon {
 }
 
 
+/* main content - Top Selling Section */
+
+
+.top__selling__section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 0;
+    gap: 2.5rem;
+}
+
+.top__selling__title {
+    margin: 0;
+    color: #1C1209;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.top__selling__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.topsell__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.topsell__item__viewport {
+    position: relative;
+    width: 87rem;
+    overflow: hidden;
+    height: 29rem;
+}
+
+.topsell__items {
+    display: flex;
+    gap: 1rem;
+    overflow: hidden;
+}
+
+.topsell__item__img {
+    border-radius: 1.2rem;
+    width: 21rem;
+}
+
+.item__info__box {
+    position: absolute;
+    border-radius: 1.2rem;
+    background-color: #D8C8B8;
+    margin-top: -6rem;
+    z-index: 1;
+    width: 21rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.item__top__info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1rem 0.5rem 0;
+}
+
+.topsell__item__title {
+    color: #452D15;
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.topsell__item__icon {}
+
+
+.item__description {
+    font-size: 0.8rem;
+    color: #462D16;
+    margin: 1.5rem 0;
+}
+
+.item__bottom__info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+}
+
+.topsell__item__price {
+    color: #B83232;
+    font-size: 1.1rem;
+}
+
+.topsell__addtocart__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: #4E342E;
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+}
+
+.topsell__addtocart__text {
+    color: #F5F5F5;
+    font-size: 0.8rem;
+}
+
+.top__selling__indicators {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.top__selling__indicator {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 1rem;
+    background-color: #C5AC95;
+    transition: all 0.3 ease;
+}
+.top__selling__indicator:nth-child(3) {
+    width: 2rem;
+    background-color: #B29172;
+}
+
 
 
 
