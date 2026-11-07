@@ -34,10 +34,13 @@
                             <input type="text" class="search__box__input" placeholder="search">
                         </div>
                         <a href="#">
-                            <img src="./images/shopping-cart.svg" alt="cart" class="search__box__icon">
+                            <img src="./images/shopping-cart.svg" alt="cart" class="search__box__icon" #cart>
+                            <div class="product-in-cart">
+                                <span class="product-number">3</span>
+                            </div>
                         </a>
                         <a href="#">
-                            <img src="./images/profile-circle.svg" alt="profile" class="search__box__icon">
+                            <img src="./images/profile-circle.svg" alt="profile" class="search__box__icon" #account>
                         </a>                        
                     </div>
                 </div>
@@ -85,10 +88,10 @@
                                         <span class="score">4.9</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                     <div class="info-box">
                                     <p class="chocolate-name">Blueberry – filled Chocolate</p>
@@ -109,10 +112,10 @@
                                         <span class="score">4.0</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                     <div class="info-box">
                                     <p class="chocolate-name">Ruby – filled Chocolate</p>
@@ -121,10 +124,10 @@
                                         <span class="score">5</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                     <div class="info-box">
                                     <p class="chocolate-name">Caramel – filled Chocolate</p>
@@ -133,10 +136,10 @@
                                         <span class="score">4.7</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                     <div class="info-box">
                                     <p class="chocolate-name">Vanilla – Filled Chocolate</p>
@@ -145,10 +148,10 @@
                                         <span class="score">4.8</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                     <div class="info-box">
                                     <p class="chocolate-name">Hazelnut – filled Chocolate</p>
@@ -157,10 +160,10 @@
                                         <span class="score">5.0</span>
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon-star"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M341.5 45.1C337.4 37.1 329.1 32 320.1 32C311.1 32 302.8 37.1 298.7 45.1L225.1 189.3L65.2 214.7C56.3 216.1 48.9 222.4 46.1 231C43.3 239.6 45.6 249 51.9 255.4L166.3 369.9L141.1 529.8C139.7 538.7 143.4 547.7 150.7 553C158 558.3 167.6 559.1 175.7 555L320.1 481.6L464.4 555C472.4 559.1 482.1 558.3 489.4 553C496.7 547.7 500.4 538.8 499 529.8L473.7 369.9L588.1 255.4C594.5 249 596.7 239.6 593.9 231C591.1 222.4 583.8 216.1 574.8 214.7L415 189.3L341.5 45.1z"/></svg>
                                     </div>
-                                    <div class="add-to-cart-button">
+                                    <button class="add-to-cart-button">
                                         <img src="./images/shopping-cart.svg" alt="cart" class="cart-icon">
                                         <span class="add-to-cart-text">Add To Cart</span>
-                                    </div>
+                                    </button>
                                     </div>
                                 </div>
                             </div>
@@ -233,19 +236,19 @@
                             <div class="icon__circle">
                                 <img src="./images/transition-order.svg" alt="" class="service__icon">
                             </div>
-                            <span class="ervice__box__text">Free Delivery Over $100</span>
+                            <span class="service__box__text">Free Delivery Over $100</span>
                         </div>
                         <div class="services__box">
                             <div class="icon__circle">
                                 <img src="./images/dollar-circle.svg" alt="" class="service__icon">
                             </div>
-                            <span class="ervice__box__text">Money Back Guarantee</span>
+                            <span class="service__box__text">Money Back Guarantee</span>
                         </div>
                         <div class="services__box">
                             <div class="icon__circle">
                                 <img src="./images/headphone.svg" alt="" class="service__icon">
                             </div>
-                            <span class="ervice__box__text">Online Support 24/7</span>
+                            <span class="service__box__text">Online Support 24/7</span>
                         </div>
                     </div>
                 </section>
@@ -343,8 +346,8 @@
                             </div>
                         </div>
                     </div>
-                    <a href="#" class="next-buttom">
-                        <buttom class="next-arrow"><img src="./images/light-arrow-circle-right.svg" alt=""></buttom>
+                    <a href="#" class="next-button">
+                        <button class="next-arrow"><img src="./images/light-arrow-circle-right.svg" alt=""></button>
                     </a>
                 </section>
                 <section class="top__selling__section">
@@ -364,10 +367,10 @@
                                             <p class="item__description">A rich taste for dark chocolate lovers</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -381,10 +384,10 @@
                                             <p class="item__description">A refreshing bite every time</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -398,10 +401,10 @@
                                             <p class="item__description">A smooth blend of hazelnut and chocolate</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -415,10 +418,10 @@
                                             <p class="item__description">Soft and delicious with a creamy center</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -432,10 +435,10 @@
                                             <p class="item__description">A delicious fusion of coffee and chocolate.</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -449,10 +452,10 @@
                                             <p class="item__description">Rich chocolate paired with buttery roasted pecans.</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">12.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -507,10 +510,10 @@
                                             <p class="item__description"> A luxurious chocolate inspired by Dubai</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">20.25 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -524,10 +527,10 @@
                                             <p class="item__description">A flavorful blend of raspberry and chocolate</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">24.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -541,10 +544,10 @@
                                             <p class="item__description">A delightful mix of blueberry and chocolate</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">24.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -558,10 +561,10 @@
                                             <p class="item__description">A smooth blend of matcha and chocolate</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">18.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -575,10 +578,10 @@
                                             <p class="item__description">Crunchy cookie pieces in creamy chocolate goodness.</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">30.50 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -592,10 +595,10 @@
                                             <p class="item__description">Naturally sweet figs meet deep chocolate richness.</p>
                                             <div class="item__bottom__info">
                                                 <p class="topsell__item__price">22.00 $</p>
-                                                <div class="topsell__addtocart__button">
+                                                <button class="topsell__addtocart__button">
                                                     <img src="./images/light-shopping-cart.png" alt="">
                                                     <span class="topsell__addtocart__text">Add To Cart</span>
-                                                </div>
+                                                </button>
                                             </div>
                                         </div>
                                     </div>
@@ -614,7 +617,7 @@
                 </section>
                 <section class="comments__section">
                     <h2 class="comment__section__title">What our customers think about us</h2>
-                    <div class="comment__cart">
+                    <article class="comment__cart">
                         <div class="profiles">
                             <img src="./images/person-profile (1).png" alt="" class="person__profile">
                             <img src="./images/person-profile (2).png" alt="" class="person__profile">
@@ -641,8 +644,77 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
+                    </article>
                 </section>
+            </div>
+            <div class="chocolate__articles__section">
+                <div class="darkbackground">
+                    <div class="article__section__title">Chocolate Articles</div>
+                    <div class="article__container">
+                        <div class="article__carts__boxes">
+                            <div class="article__box">
+                                <img src="./images/img (1).png" alt="" class="cart-image">
+                                <div class="article__cart__content">
+                                    <h5 class="article__cart__title">Health Benefits of Dark Chocolate</h5>
+                                    <p class="article__cart__text">Chocolate has long been a beloved treat cherished by people of all ages and cultures, but pairing it with the right beverage or accompaniment can elevate its flavors to a whole new level of enjoyment. we believe the art of chocolate pairing should be approachable and enjoyable for everyone, regardless of their experience level. Here is a comprehensive guide to creating harmonious combinations that will delight your taste buds and enhance your chocolate experience.</p>
+                                    <div class="cart__bottom">
+                                        <div class="cart__calendar">
+                                            <img src="./images/calendar.png" alt="">
+                                            <span class="cart__date">12 Nov 2024</span>
+                                        </div>
+                                        <img src="./images/dark-arrow-right.png" alt="" class="right-arrow">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="article__box">
+                                <img src="./images/img (2).png" alt="" class="cart-image">
+                                <div class="article__cart__content">
+                                    <h5 class="article__cart__title">The Art of Chocolate Pairing</h5>
+                                    <p class="article__cart__text">The process of chocolate making from the tree to a chocolate bar can be broken down into seven basic steps: harvest, fermentation, drying, roasting, winnowing, refining, and tempering. Except for in very rare cases, each one of these steps has been done— to some extent— for every chocolate bar you've ever had.</p>
+                                    <div class="cart__bottom">
+                                        <div class="cart__calendar">
+                                            <img src="./images/calendar.png" alt="">
+                                            <span class="cart__date">22 Dec 2023</span>
+                                        </div>
+                                        <img src="./images/dark-arrow-right.png" alt="" class="right-arrow">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="article__box">
+                                <img src="./images/img (3).png" alt="" class="cart-image">
+                                <div class="article__cart__content">
+                                    <h5 class="article__cart__title">How Chocolate is Made</h5>
+                                    <p class="article__cart__text">If you are living a vegan lifestyle there are several options for you. Either only consume dark chocolate with a cocoa content of 70% and above. High quality chocolate is often vegan. Alternatively, try our delicious collection of plant based chocolates and satisfy your sweet tooth. A delicious range of organic plant based chocolate bars is featured in this collection. This chocolate is naturally dairy-free. It is made without ingredients that come from animals. A typical chocolate bar should include cocoa, sugar, cocoa butter, vanilla and frequently soy lecithin. The fewer ingredients, the better. Thus, lactose, and any additives or artificial flavorings are omitted. </p>
+                                    <div class="cart__bottom">
+                                        <div class="cart__calendar">
+                                            <img src="./images/calendar.png" alt="">
+                                            <span class="cart__date">10 Feb 2024</span>
+                                        </div>
+                                        <img src="./images/dark-arrow-right.png" alt="" class="right-arrow">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="article__box">
+                                <img src="./images/img (4).png" alt="" class="cart-image">
+                                <div class="article__cart__content">
+                                    <h5 class="article__cart__title">Vegan and Sugar-Free Chocolates</h5>
+                                    <p class="article__cart__text">Eating dark chocolate with high cocoa content in moderation can deliver antioxidants and minerals and may help protect you from heart disease. But it may also contain high amounts of sugar and calories.</p>
+                                    <div class="cart__bottom">
+                                        <div class="cart__calendar">
+                                            <img src="./images/calendar.png" alt="">
+                                            <span class="cart__date">17 Jun 2024</span>
+                                        </div>
+                                        <img src="./images/dark-arrow-right.png" alt="" class="right-arrow">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="viewall__button">
+                            <img src="./images/dark-arrow-right.png" alt="">
+                            <span class="viewall__text">View All</span>
+                        </div>
+                    </div>
+                </div>
             </div>
             <section class="FAQs__section">
                 <div class="container">
@@ -666,9 +738,9 @@
                                 </div>
                                 <h3 class="askbox__title">Can I customize my VelvetCacao chocolate box?</h3>
                             </div>
-                            <din class="ask__reply__box">
+                            <div class="ask__reply__box">
                                 <p class="ask__reply">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem saepe nobis officia facere, sint tempora culpa molestias reiciendis. Iusto praesentium modi eveniet aliquid quisquam earum perspiciatis laborum expedita quibusdam cum similique, alias nobis facilis hic nostrum necessitatibus in illo aperiam! Eligendi ipsum praesentium deserunt quas inventore libero perspiciatis ullam error doloribus. Dolor necessitatibus commodi mollitia placeat, eligendi nesciunt repellendus error libero! Molestiae, eos? Eligendi, cumque debitis blanditiis ducimus quia nisi error aliquam dolorum! Necessitatibus, natus!</p>
-                            </din>
+                            </div>
                         </div>
                         <div class="askbox">
                             <div class="ask__box__title">
