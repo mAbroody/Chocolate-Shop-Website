@@ -1008,7 +1008,6 @@ a:hover .search__box__icon {
 
 .story__section {
     background-color: #D8C8B8;
-    margin: 3rem 0;
 }
 
 .container {
@@ -1089,6 +1088,229 @@ a:hover .search__box__icon {
 }
 
 
+/* main content - copy top selling */
+
+
+/* main content - Comment Sections */
+
+
+.comments__section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 3rem 0;
+    padding: 3rem 0;
+    gap: 3rem;
+}
+
+.comment__section__title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #1C1209;
+    margin: 0;
+}
+
+.comment__cart {
+    position: relative;
+    background-color: #D8C8B8;
+    border-radius: 1.3rem;
+    width: 43.5rem;
+    height: 20.5rem;
+}
+
+.person__profile:nth-child(1) {
+    position: absolute;
+    top: -2rem;
+    left: -6rem;
+}
+.person__profile:nth-child(2) {
+    position: absolute;
+    top: 30%;
+    left: -15rem;
+}
+.person__profile:nth-child(3) {
+    position: absolute;
+    bottom: 2rem;
+    left: -6rem;
+    z-index: 5;
+}
+.person__profile:nth-child(4) {
+    position: absolute;
+    top: 6.5rem;
+    left: 6.5rem;
+    z-index: 5;
+}
+.person__profile:nth-child(5) {
+    position: absolute;
+    top: -2rem;
+    right: -6rem;
+    z-index: 5;
+}
+.person__profile:nth-child(6) {
+    position: absolute;
+    top: 30%;
+    right: -15rem;
+}
+.person__profile:nth-child(7) {
+    position: absolute;
+    bottom: 2rem;
+    right: -6rem;
+
+}
+
+/* profiles - positions */
+
+.p0 {
+}
+
+.p1 {
+}
+
+.p2 {
+}
+
+.p3 {
+}
+
+.p4 {
+}
+
+.p5 {
+}
+
+.p6 {
+}
+
+
+.decorative__topleft_item {
+    position: absolute;
+    width: 7.5rem;
+    height: 7.5rem;
+    background-color: #744B24;
+    top: 0;
+    left: 0;
+    border-radius: 1.3rem 0 1.3rem 0;
+    z-index: 2;
+}
+
+.decorative__rightbottom_item {
+    position: absolute;
+    width: 7.5rem;
+    height: 7.5rem;
+    background-color: #5D3C1D;
+    right: 0;
+    bottom: 0;
+    border-radius: 1.3rem 0 1.3rem 0;
+    z-index: 2;
+}
+
+.commentcart__cover {
+    position: absolute;
+    width: 43.5rem;
+    height: 20.5rem;
+}
+
+.comment__content__cart {
+    width: 36.5rem;
+    height: 13.5rem;
+    position: relative;
+    top: 3.5rem;
+    left: 3.5rem;
+    border-radius: 0 1.3rem 0 1.3rem;
+    overflow: hidden;
+    background: rgb(130, 84, 42);
+}
+
+.for-animation__box {
+    width: 36rem;
+    height: 13rem;
+    top: 0.25rem;
+    left: 0.25rem;
+    position: absolute;
+    border-radius: 0 1.3rem 0 1.3rem;
+    background: #D8C8B8;
+    backdrop-filter: blur(0.8rem);
+    -webkit-backdrop-filter: blur(0.8rem);
+    z-index: 3;
+}
+
+.comment__content__cart::before {
+    content: "";
+    position: absolute;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 2.5rem;
+    z-index: 10;
+    background: radial-gradient(
+        circle,
+        rgba(216, 200, 184, 1) 0%,
+        rgba(216, 200, 184, 1) 10%,
+        rgba(130, 84, 42, 1) 100%
+        );
+        offset-anchor: center;
+    offset-path: inset(0 round 0 1.3rem 0 1.3rem);
+    animation: before-path 10s linear forwards;
+}
+.comment__content__cart::after {
+    content: "";
+    position: absolute;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 2.5rem;
+    z-index: 10;
+    background: radial-gradient(
+        circle,
+        rgba(216, 200, 184, 1) 0%,
+        rgba(216, 200, 184, 1) 10%,
+        rgba(130, 84, 42, 1) 100%
+        );
+        offset-anchor: center;
+    offset-path: inset(0 round 0 1.3rem 0 1.3rem);
+    animation: after-path 10s linear forwards;
+}
+
+
+.comment__content {
+    width: 36rem;
+    height: 13rem;
+    top: 0.25rem;
+    left: 0.25rem;
+    position: absolute;
+    border-radius: 0 1.3rem 0 1.3rem;
+    background: rgba(216, 200, 184, 0.5);
+    backdrop-filter: blur(0.8rem);
+    -webkit-backdrop-filter: blur(0.8rem);
+    z-index: 3;
+}
+
+.comment__info {
+    margin: 3rem 0 1rem 6rem;
+}
+
+.person__name {
+    margin-bottom: 0.2rem;
+    color: #080808;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.comment__date {
+    color: #646464;
+    font-size: 0.6rem;
+}
+
+.comment__time {
+    color: #646464;
+    font-size: 0.6rem;
+}
+
+.person__comment {
+    color: #080808;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    width: 33rem;
+    padding-left: 3rem;
+}
 
 
 
@@ -1099,10 +1321,95 @@ a:hover .search__box__icon {
 
 
 
+/* footer content */
+
+
+.footer__content {
+    background-color: #1C1209;
+    padding: 5rem 0;
+}
+
+.footer__content__container {
+    display: grid;
+    grid-template-columns: 3fr 1.3fr 1fr 1.3fr 1.3fr;
+    gap: 3rem;
+    margin: 1rem 3rem;
+}
+
+.footer__content__culomn {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.brand-introduce {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer__links__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.links__wrapper {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.footer__culomn__title {
+    color: #F5F5F5;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.footer__culomn__text {
+    color: #F5F5F5;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 0;
+}
 
 
 
+/* footer - end */
 
+.footer__end {
+    background-color: #C5AC95;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.footer-end-licence {
+    font-size: 0.8rem;
+    color: #1C1209;
+    margin: 0;
+}
+
+
+
+/* animations */
+/* comment - animation */
+
+@keyframes before-path {
+    from {
+        offset-distance: 0%;
+    }
+    to {
+        offset-distance: 50%;
+    }
+}
+
+@keyframes after-path {
+    from {
+        offset-distance: 50%;
+    }
+    to {
+        offset-distance: 100%;
+    }
+}
 
 
 /* Project Responsive */
