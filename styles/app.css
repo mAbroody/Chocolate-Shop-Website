@@ -1132,19 +1132,19 @@ a:hover .search__box__icon {
     position: absolute;
     bottom: 2rem;
     left: -6rem;
-    z-index: 5;
+    z-index: 6;
 }
 .person__profile:nth-child(4) {
     position: absolute;
     top: 6.5rem;
     left: 6.5rem;
-    z-index: 5;
+    z-index: 6;
 }
 .person__profile:nth-child(5) {
     position: absolute;
     top: -2rem;
     right: -6rem;
-    z-index: 5;
+    z-index: 6;
 }
 .person__profile:nth-child(6) {
     position: absolute;
@@ -1190,7 +1190,7 @@ a:hover .search__box__icon {
     top: 0;
     left: 0;
     border-radius: 1.3rem 0 1.3rem 0;
-    z-index: 2;
+    z-index: 0;
 }
 
 .decorative__rightbottom_item {
@@ -1201,7 +1201,17 @@ a:hover .search__box__icon {
     right: 0;
     bottom: 0;
     border-radius: 1.3rem 0 1.3rem 0;
-    z-index: 2;
+    z-index: 0;
+}
+
+.decorative__topleft_item.second-layout {
+    top: -3.75rem;
+    left: -3.75rem;
+}
+
+.decorative__rightbottom_item.second-layout {
+    right: -3.75rem;
+    bottom: -3.75rem;
 }
 
 .commentcart__cover {
@@ -1221,62 +1231,56 @@ a:hover .search__box__icon {
     background: rgb(130, 84, 42);
 }
 
-.for-animation__box {
-    width: 36rem;
-    height: 13rem;
-    top: 0.25rem;
-    left: 0.25rem;
-    position: absolute;
-    border-radius: 0 1.3rem 0 1.3rem;
-    background: #D8C8B8;
-    backdrop-filter: blur(0.8rem);
-    -webkit-backdrop-filter: blur(0.8rem);
-    z-index: 3;
-}
-
 .comment__content__cart::before {
     content: "";
     position: absolute;
-    width: 5rem;
-    height: 5rem;
+    width: 10rem;
+    height: 10rem;
     border-radius: 2.5rem;
-    z-index: 10;
+    z-index: 2;
     background: radial-gradient(
         circle,
         rgba(216, 200, 184, 1) 0%,
-        rgba(216, 200, 184, 1) 10%,
-        rgba(130, 84, 42, 1) 100%
+        rgb(130, 84, 42) 50%,
+        rgb(130, 84, 42) 100%
         );
         offset-anchor: center;
     offset-path: inset(0 round 0 1.3rem 0 1.3rem);
-    animation: before-path 10s linear forwards;
+    animation: before-path 5s linear forwards;
 }
 .comment__content__cart::after {
     content: "";
     position: absolute;
-    width: 5rem;
-    height: 5rem;
+    width: 10rem;
+    height: 10rem;
     border-radius: 2.5rem;
-    z-index: 10;
+    z-index: 2;
     background: radial-gradient(
         circle,
         rgba(216, 200, 184, 1) 0%,
-        rgba(216, 200, 184, 1) 10%,
-        rgba(130, 84, 42, 1) 100%
+        rgb(130, 84, 42) 50%,
+        rgb(130, 84, 42) 100%
         );
         offset-anchor: center;
     offset-path: inset(0 round 0 1.3rem 0 1.3rem);
-    animation: after-path 10s linear forwards;
+    animation: after-path 5s linear forwards;
 }
 
-
-.comment__content {
+.for-animation-cover {
     width: 36rem;
     height: 13rem;
     top: 0.25rem;
     left: 0.25rem;
+    border-radius: 0 1.1rem 0 1.3rem;
     position: absolute;
-    border-radius: 0 1.3rem 0 1.3rem;
+    background: #D8C8B8;
+    overflow: hidden;
+    z-index: 3;
+}
+
+.comment__content {
+    top: 0;
+    left: 0;
     background: rgba(216, 200, 184, 0.5);
     backdrop-filter: blur(0.8rem);
     -webkit-backdrop-filter: blur(0.8rem);
@@ -1284,7 +1288,7 @@ a:hover .search__box__icon {
 }
 
 .comment__info {
-    margin: 3rem 0 1rem 6rem;
+    margin: 3.5rem 0 1rem 6.5rem;
 }
 
 .person__name {
@@ -1319,6 +1323,85 @@ a:hover .search__box__icon {
 
 
 
+
+/* main content - F&Qs section */
+
+
+.FAQs__section {
+    margin: 3rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.FAQs__section__title {
+    font-weight: 600;
+    font-size: 2rem;
+    margin: 0 auto 5rem auto;
+}
+
+.asks__boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.askbox {
+    display: flex;
+    flex-direction: column;
+    background-color: #C5AC95;
+    border-radius: 1rem;
+    padding: 1.2rem 3rem;
+    width: 75rem;
+}
+
+.ask__box__title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.askbox__title {
+    color: #080808;
+    margin: 0;
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.icon__plus {
+    border: 2.5px solid #080808;
+    border-radius: 2rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plus {
+    fill: #080808;
+    width: 1rem;
+    height: 1rem;
+}
+
+.ask__reply__box {
+    display: grid;
+    grid-template-rows: 0fr;
+    margin-top: -1rem;
+    height: 1rem;
+    transition: grid-template-rows 0.4s ease;
+}
+
+.ask__reply {
+    overflow: hidden;
+}
+
+.ask__reply__box.active{
+    grid-template-rows: 1fr;
+    margin-top: 1rem;
+    height: auto;
+}
 
 
 /* footer content */
