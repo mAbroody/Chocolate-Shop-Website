@@ -14,8 +14,10 @@
         <img src="../images/cookies-bg (2).png" alt="" class="background_img left">
         <img src="../images/cookies-bg (1).png" alt="" class="background_img right">
         <div class="bgcolor"></div>
-        <div class="signup__card">
-            <form action="get" class="signup__form">
+        
+        <!-- sign up form -->
+        <div class="form__card" id="signup-form" hidden>
+            <form method="get" class="form">
                 <div class="form__logo">
                     <img src="../images/dark-logo.png" alt="">
                 </div>
@@ -23,7 +25,7 @@
                     <h1 class="form__title__main">Sign Up</h1>
                     <div class="form__title__info">
                         <p class="form__title__text">Do you have an account?</p>
-                        <a href="#" class="form__link">Log in</a>
+                        <a href="#login-form" class="form__link">Log in</a>
                     </div>
                 </div>
                 <div class="form__input">
@@ -36,25 +38,25 @@
                     </div>
                 </div>
                 <div class="form__input">
-                    <label class="input__title" for="email">
+                    <label class="input__title" for="signup-email">
                         Email <span class="star_required">*</span></label>
                     <div class="input__content">
                         <div class="toggle__button">
                             <img src="../images/eye-icon.png" alt="">
                             <div class="croos_on_eye"></div>
                         </div>
-                        <input type="text" name="email" value="" id="email" placeholder="Enter your email" required>
+                        <input type="text" name="email" value="" id="signup-email" placeholder="Enter your email" required>
                     </div>
                 </div>
                 <div class="form__input">
-                    <label class="input__title" for="password">
+                    <label class="input__title" for="signup-password">
                         Password <span class="star_required">*</span></label>
                     <div class="input__content">
                         <div class="toggle__button">
                             <img src="../images/eye-icon.png" alt="">
                             <div class="croos_on_eye active"></div>
                         </div>                        
-                        <input type="password" name="password" value="" id="password" placeholder="Enter your password" required minlength="4" maxlength="16">
+                        <input type="password" name="password" value="" id="signup-password" placeholder="Enter your password" required minlength="4" maxlength="16">
                     </div>
                 </div>
                 <div class="submit__input">
@@ -63,16 +65,191 @@
                         <span class="line__separator__text">or</span>
                     </div>
                     <div class="existaccount__auth">
-                        <button class="account__auth">
+                        <button type="button" class="account__auth">
                             <img src="../images/dark-google-logo.png" alt="">
                             <span class="button__text">Google</span>
                         </button>
-                        <button class="account__auth">
+                        <button type="button" class="account__auth">
                             <img src="../images/dark-facebook-logo.png" alt="">
                             <span class="button__text">Facebook</span>
                         </button>
                     </div>
                 </div>
+            </form>
+        </div>
+
+        <!-- log in form -->
+        <div class="form__card" id="login-form">
+            <form method="get" class="form">
+                <div class="form__logo">
+                    <img src="../images/dark-logo.png" alt="">
+                </div>
+                <div class="form__title">
+                    <h1 class="form__title__main">Log in</h1>
+                    <div class="form__title__info">
+                        <p class="form__title__text">Don’t have an account?</p>
+                        <a href="#signup-form" class="form__link">Creat now</a>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="login-email">
+                        Email </label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/sms-icon.png" alt="">
+                            <div class="croos_on_eye"></div>
+                        </div>
+                        <input type="email" name="email" value="" id="login-email" placeholder="Enter your email" required autocomplete>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="login-password">
+                        Password </label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/eye-icon.png" alt="">
+                            <div class="croos_on_eye active"></div>
+                        </div>                        
+                        <input type="password" name="password" value="" id="login-password" placeholder="Enter your password" required autocomplete minlength="4" maxlength="16">
+                    </div>
+                </div>
+                <div class="form__option">
+                    <div class="save__info">
+                        <input type="checkbox" id="save-info" name="save-info" value="true">
+                        <label for="save-info" class="saveinfo_label">Save account</label>
+                    </div>
+                    <a href="#forgot-password-form" class="forget__pass__link">Forget password?</a>
+                </div>
+                <div class="submit__input">
+                    <button type="submit" class="submit__button" id="create__account__button">Submit</button>
+                    <div class="line__separator">
+                        <span class="line__separator__text">or</span>
+                    </div>
+                    <div class="existaccount__auth">
+                        <button type="button" class="account__auth">
+                            <img src="../images/dark-google-logo.png" alt="">
+                            <span class="button__text">Google</span>
+                        </button>
+                        <button type="button" class="account__auth">
+                            <img src="../images/dark-facebook-logo.png" alt="">
+                            <span class="button__text">Facebook</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- forgot password form -->
+        <div class="form__card" id="forgot-password-form" hidden>
+            <form method="get" class="form">
+                <div class="form__logo">
+                    <img src="../images/dark-logo.png" alt="">
+                </div>
+                <div class="form__title">
+                    <h1 class="form__title__main">Forget your passwprd?</h1>
+                    <div class="form__title__info">
+                        <p class="form__title__text">Don’t worry, happens to all of us. Enter your email below to recover your password</p>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="forgot-email">
+                        Email</label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/sms-icon.png" alt="">
+                            <div class="croos_on_eye"></div>
+                        </div>
+                        <input type="email" name="email" value="" id="forgot-email" placeholder="Enter your email" required autocomplete>
+                    </div>
+                </div>
+                <div class="submit__input">
+                    <button type="submit" class="submit__button" id="create__account__button">Submit</button>
+                </div>
+                <a href="#login-form" class="return__button">
+                    <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
+                    <span class="return__button__text">Back to login</span>
+                </a>
+            </form>
+        </div>
+        
+        <!-- verify code form -->
+        <div class="form__card" id="verify-code-form" hidden>
+            <form method="get" class="form">
+                <div class="form__logo">
+                    <img src="../images/dark-logo.png" alt="">
+                </div>
+                <div class="form__title">
+                    <h1 class="form__title__main">Verify code</h1>
+                    <div class="form__title__info">
+                        <p class="form__title__text">An authentication code has been sent to your email.</p>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="code-email">
+                        Code </label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/sms-icon.png" alt="">
+                            <div class="croos_on_eye"></div>
+                        </div>
+                        <input type="text" name="email" value="" id="code-email" placeholder="Enter your code" required>
+                    </div>
+                </div>
+                <div class="resend_code">
+                    <span class="resend_code_text">Didn’t receive a code?</span>
+                    <a href="#" class="resend__code"> Resend</a>
+                </div>
+                <div class="submit__input">
+                    <button type="submit" class="submit__button" id="create__account__button">Verify</button>
+                </div>
+                <a href="#login-form" class="return__button">
+                    <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
+                    <span class="return__button__text">Back to login</span>
+                </a>
+            </form>
+        </div>
+
+        <!-- set password form -->
+        <div class="form__card" id="set-password-form" hidden>
+            <form method="get" class="form">
+                <div class="form__logo">
+                    <img src="../images/dark-logo.png" alt="">
+                </div>
+                <div class="form__title">
+                    <h1 class="form__title__main">Set a password</h1>
+                    <div class="form__title__info">
+                        <p class="form__title__text">Your previous password has been reset. <br>Please set a new password for your account.</p>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="new-password">
+                        Create Password </label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/eye-icon.png" alt="">
+                            <div class="croos_on_eye active"></div>
+                        </div>                        
+                        <input type="password" name="password" value="" id="new-password" placeholder="Enter password" required minlength="4" maxlength="16">
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="renew-password">
+                        Password </label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/eye-icon.png" alt="">
+                            <div class="croos_on_eye active"></div>
+                        </div>                        
+                        <input type="password" name="password" value="" id="renew-password" placeholder="Re-enter password" required minlength="4" maxlength="16">
+                    </div>
+                </div>
+                <div class="submit__input">
+                    <button type="submit" class="submit__button" id="create__account__button">Set password</button>
+                </div>
+                <a href="#login-form" class="return__button">
+                    <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
+                    <span class="return__button__text">Back to login</span>
+                </a>
             </form>
         </div>
     </div>

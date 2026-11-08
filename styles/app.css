@@ -22,7 +22,7 @@
 /* Normalize Css */
 
 html {
-    line-height: 1.15;
+    line-height: 1.5;
     -webkit-text-size-adjust: 100%;
 }
 
@@ -103,7 +103,7 @@ select,
 textarea {
     font-family: inherit;
     font-size: 100%;
-    line-height: 1.15;
+    line-height: 1.5;
     margin: 0;
 }
 
@@ -230,8 +230,7 @@ body {
     --color-8: #6B5651;
     --color-9: #2E2E2E;
     --color-10: #4E342E;
-    --color-11: #34231F;
-    --color-12: #100A09;
+    --color-11: #271A17;
 }
 
 .container {
@@ -1281,7 +1280,7 @@ a:hover .search__box__icon {
         );
         offset-anchor: center;
     offset-path: inset(0 round 0 1.3rem 0 1.3rem);
-    animation: before-path 5s linear forwards;
+    animation: before-path 5s linear infinite;
 }
 .comment__content__cart::after {
     content: "";
@@ -1298,7 +1297,7 @@ a:hover .search__box__icon {
         );
         offset-anchor: center;
     offset-path: inset(0 round 0 1.3rem 0 1.3rem);
-    animation: after-path 5s linear forwards;
+    animation: after-path 5s linear infinite;
 }
 
 .for-animation-cover {
@@ -1346,7 +1345,6 @@ a:hover .search__box__icon {
 .person__comment {
     color: #080808;
     font-size: 0.8rem;
-    line-height: 1.5;
     width: 33rem;
     padding-left: 3rem;
 }
@@ -1418,7 +1416,6 @@ a:hover .search__box__icon {
 .article__cart__text {
     width: 18rem;
     font-size: 0.8rem;
-    line-height: 1.5;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
@@ -1595,7 +1592,6 @@ a:hover .search__box__icon {
 .footer__culomn__text {
     color: #F5F5F5;
     font-size: 1rem;
-    line-height: 1.5;
     margin: 0;
 }
 

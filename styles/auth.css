@@ -5,6 +5,8 @@
     opacity: 0.3;
     background-color: #646464;
     z-index: -1;
+
+    perspective: 65rem;
 }
 
 .background_img {
@@ -27,18 +29,25 @@
     display: flex;
     align-items: center;
     justify-content: center;
+
+    transform-origin: center;
+    backface-visibility: hidden;
 }
 
-.signup__card {
+.form__card[hidden] {
+    display: none;
+}
+
+.form__card {
     background-color: var(--color-2);
     border-radius: 1rem;
     padding: 3rem 4.5rem;
     opacity: 0.9;
-    width: 35%;
+    width: 30%;
     min-width: 25rem;
 }
 
-.signup__form {
+.form {
     display: flex;
     align-items: center;
     flex-direction: column;
@@ -63,11 +72,13 @@
 .form__title__info {
     display: flex;
     gap: 0.2rem;
+    padding: 0 2rem;
 }
 
 .form__title__text {
     color: var(--color-4);
-    font-size: 0.6rem;
+    font-size: 0.7rem;
+    text-align: center;
     margin: 0;
 }
 
@@ -104,6 +115,7 @@
 
 input {
     border: none;
+    color: var(--color-11);
     background-color: transparent;
 }
 
@@ -132,6 +144,52 @@ input::placeholder {
 .croos_on_eye.active {
     visibility: visible;
 }
+
+.form__option {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.save__info {
+    display: flex;
+    gap: 0.3rem;
+}
+
+.save__info input {
+    appearance: none;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 0.2rem;
+    border: 1px solid var(--color-11);
+}
+
+.saveinfo_label {
+    font-size: 0.9rem;
+    color: var(--color-11);
+}
+
+.forget__pass__link, .return__button__text {
+    color: var(--color-5);
+    font-size: 0.8rem;
+}
+
+.resend_code {
+    text-align: left;
+    width: 100%;
+}
+
+.resend_code_text {
+    color: var(--color-11);
+    font-size: 0.8rem;
+}
+
+.resend__code {
+    color: var(--color-11);
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
 
 .submit__input {
     display: flex;
@@ -189,4 +247,36 @@ input::placeholder {
 .button__text {
     color: var(--color-11);
     font-size: 0.9rem;
+}
+
+.return__button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.return__arrow {
+    transform: rotate(180deg);
+    width: 1.2rem;
+}
+
+
+
+/* flip animations */
+
+
+.form__card.flip-in {
+    animation: flip-in 0.5s ease both;
+}
+
+@keyframes flip-in {
+    from {
+        transform: rotateX(-90deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotateX(0);
+        opacity: 0.9;
+    }
 }
