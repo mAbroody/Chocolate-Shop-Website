@@ -1,20 +1,3 @@
-
-
-:root {
-    --color-1: #897874;
-    --color-2: #E8DED5;
-    --color-3: #B83232;
-    --color-4: #462D16;
-    --color-5: #100A09;
-    --color-6: #34231F;
-    --color-7: #F5F5F5;
-    --color-8: #6B5651;
-    --color-9: #2E2E2E;
-    --color-10: #4E342E;
-    --color-11: #34231F;
-    --color-12: #100A09;
-}
-
 .bgcolor {
     position: absolute;
     width: 100vw;
@@ -40,7 +23,6 @@
    
 .forms__container {
     position: relative;
-    overflow-y: hidden;
     height: 100vh;
     display: flex;
     align-items: center;
