@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <link rel="stylesheet" href="../styles/app.css" />
+    <link rel="stylesheet" href="../styles/auth.css" />
+</head>
+<body>
+    <div class="forms__container">
+        <img src="../images/cookies-bg (2).png" alt="" class="background_img left">
+        <img src="../images/cookies-bg (1).png" alt="" class="background_img right">
+        <div class="bgcolor"></div>
+        <div class="signup__card">
+            <form action="get" class="signup__form">
+                <div class="form__logo">
+                    <img src="../images/dark-logo.png" alt="">
+                </div>
+                <div class="form__title">
+                    <h1 class="form__title__main">Sign Up</h1>
+                    <div class="form__title__info">
+                        <p class="form__title__text">Do you have an account?</p>
+                        <a href="#" class="form__link">Log in</a>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="username">
+                        Name <span class="star_required">*</span>
+                    </label>
+                    <div class="input__content">
+                        <img src="../images/sms-icon.png" alt="">
+                        <input type="text" name="username" value="" id="username" placeholder="Enter your name" required minlength="4" maxlength="20">
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="email">
+                        Email <span class="star_required">*</span></label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/eye-icon.png" alt="">
+                            <div class="croos_on_eye"></div>
+                        </div>
+                        <input type="text" name="email" value="" id="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+                <div class="form__input">
+                    <label class="input__title" for="password">
+                        Password <span class="star_required">*</span></label>
+                    <div class="input__content">
+                        <div class="toggle__button">
+                            <img src="../images/eye-icon.png" alt="">
+                            <div class="croos_on_eye active"></div>
+                        </div>                        
+                        <input type="password" name="password" value="" id="password" placeholder="Enter your password" required minlength="4" maxlength="16">
+                    </div>
+                </div>
+                <div class="submit__input">
+                    <button type="submit" class="submit__button" id="create__account__button">Create account</button>
+                    <div class="line__separator">
+                        <span class="line__separator__text">or</span>
+                    </div>
+                    <div class="existaccount__auth">
+                        <button class="account__auth">
+                            <img src="../images/dark-google-logo.png" alt="">
+                            <span class="button__text">Google</span>
+                        </button>
+                        <button class="account__auth">
+                            <img src="../images/dark-facebook-logo.png" alt="">
+                            <span class="button__text">Facebook</span>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

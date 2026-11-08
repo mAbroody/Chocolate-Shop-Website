@@ -1,0 +1,210 @@
+
+
+:root {
+    --color-1: #897874;
+    --color-2: #E8DED5;
+    --color-3: #B83232;
+    --color-4: #462D16;
+    --color-5: #100A09;
+    --color-6: #34231F;
+    --color-7: #F5F5F5;
+    --color-8: #6B5651;
+    --color-9: #2E2E2E;
+    --color-10: #4E342E;
+    --color-11: #34231F;
+    --color-12: #100A09;
+}
+
+.bgcolor {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.3;
+    background-color: #646464;
+    z-index: -1;
+}
+
+.background_img {
+    position: absolute;
+    height: 100vh;
+    z-index: -1;
+}
+
+.background_img.right {
+    right: 0;
+}
+
+.background_img.left {
+    left: 0;
+}
+   
+.forms__container {
+    position: relative;
+    overflow-y: hidden;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup__card {
+    background-color: var(--color-2);
+    border-radius: 1rem;
+    padding: 3rem 4.5rem;
+    opacity: 0.9;
+    width: 35%;
+    min-width: 25rem;
+}
+
+.signup__form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.form__title {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form__title__main {
+    color: var(--color-4);
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.form__title__info {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.form__title__text {
+    color: var(--color-4);
+    font-size: 0.6rem;
+    margin: 0;
+}
+
+.form__link {
+    color: var(--color-4);
+    font-size: 0.6rem;
+    margin: 0;
+}
+
+.form__input {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.input__title {
+    color: var(--color-4);
+    font-size: 1rem;
+}
+
+.star_required {
+    color: var(--color-3);
+}
+
+.input__content {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid var(--color-1);
+}
+
+input {
+    border: none;
+    background-color: transparent;
+}
+
+input:focus {
+    outline: none;
+}
+
+input::placeholder {
+    color: var(--color-1);
+    font-size: 1rem;
+}
+
+.toggle__button {
+    display: grid;
+    grid-template-columns: repeat(2, 0.75rem);
+}
+
+.croos_on_eye {
+    width: 1.6rem;
+    height: 2px;
+    background-color: var(--color-8);
+    transform: translateX(-0.75rem) translateY(0.75rem) rotate(-35deg);
+    visibility: hidden;
+}
+
+.croos_on_eye.active {
+    visibility: visible;
+}
+
+.submit__input {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.submit__button {
+    background-color: var(--color-5);
+    color: var(--color-7);
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 2rem;
+    text-align: center;
+    padding: 0.7rem 1.5rem;
+    border: none;
+}
+
+.line__separator {
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.line__separator__text {
+    font-size: 0.8rem;
+    color: var(--color-9);
+    display: grid;
+    background-color: var(--color-2);
+    padding: 0.5rem;
+}
+
+.existaccount__auth {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.account__auth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 0.5rem;
+    background-color: transparent;
+    border: 1px solid var(--color-11);
+    border-radius: 2rem;
+    padding: 0.7rem 1.5rem 0.7rem 1rem;
+}
+
+.button__text {
+    color: var(--color-11);
+    font-size: 0.9rem;
+}
