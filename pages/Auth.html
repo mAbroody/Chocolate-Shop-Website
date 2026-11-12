@@ -25,7 +25,7 @@
                     <h1 class="form__title__main">Sign Up</h1>
                     <div class="form__title__info">
                         <p class="form__title__text">Do you have an account?</p>
-                        <a href="#login-form" class="form__link">Log in</a>
+                        <a href="#login-form" data-form="login-form" class="form__link">Log in</a>
                     </div>
                 </div>
                 <div class="form__input">
@@ -88,7 +88,7 @@
                     <h1 class="form__title__main">Log in</h1>
                     <div class="form__title__info">
                         <p class="form__title__text">Don’t have an account?</p>
-                        <a href="#signup-form" class="form__link">Creat now</a>
+                        <a href="#signup-form" data-form="signup-form" class="form__link">Creat now</a>
                     </div>
                 </div>
                 <div class="form__input">
@@ -118,7 +118,7 @@
                         <input type="checkbox" id="save-info" name="save-info" value="true">
                         <label for="save-info" class="saveinfo_label">Save account</label>
                     </div>
-                    <a href="#forgot-password-form" class="forget__pass__link">Forget password?</a>
+                    <a href="#forgot-password-form" data-form="forgot-password-form" class="forget__pass__link">Forget password?</a>
                 </div>
                 <div class="submit__input">
                     <button type="submit" class="submit__button" id="create__account__button">Submit</button>
@@ -141,7 +141,7 @@
 
         <!-- forgot password form -->
         <div class="form__card" id="forgot-password-form" hidden>
-            <form method="get" class="form">
+            <form method="get" class="form" data-next-form="verify-code-form">
                 <div class="form__logo">
                     <img src="../images/dark-logo.png" alt="">
                 </div>
@@ -165,7 +165,7 @@
                 <div class="submit__input">
                     <button type="submit" class="submit__button" id="create__account__button">Submit</button>
                 </div>
-                <a href="#login-form" class="return__button">
+                <a href="#login-form" data-form="login-form" class="return__button">
                     <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
                     <span class="return__button__text">Back to login</span>
                 </a>
@@ -174,7 +174,7 @@
         
         <!-- verify code form -->
         <div class="form__card" id="verify-code-form" hidden>
-            <form method="get" class="form">
+            <form method="get" class="form" data-next-form="set-password-form">
                 <div class="form__logo">
                     <img src="../images/dark-logo.png" alt="">
                 </div>
@@ -202,7 +202,7 @@
                 <div class="submit__input">
                     <button type="submit" class="submit__button" id="create__account__button">Verify</button>
                 </div>
-                <a href="#login-form" class="return__button">
+                <a href="#login-form" data-form="login-form" class="return__button">
                     <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
                     <span class="return__button__text">Back to login</span>
                 </a>
@@ -211,7 +211,7 @@
 
         <!-- set password form -->
         <div class="form__card" id="set-password-form" hidden>
-            <form method="get" class="form">
+            <form method="get" class="form" data-next-form="login-form">
                 <div class="form__logo">
                     <img src="../images/dark-logo.png" alt="">
                 </div>
@@ -246,12 +246,13 @@
                 <div class="submit__input">
                     <button type="submit" class="submit__button" id="create__account__button">Set password</button>
                 </div>
-                <a href="#login-form" class="return__button">
+                <a href="#login-form" data-form="login-form" class="return__button">
                     <img src="../images/dark-arrow-right.png" alt="" class="return__arrow">
                     <span class="return__button__text">Back to login</span>
                 </a>
             </form>
         </div>
     </div>
+    <script src="../scripts/auth.js"></script>
 </body>
 </html>
