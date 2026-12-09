@@ -242,7 +242,7 @@ body {
     /* max-width: 100rem; */
     padding: 0 3.5rem;
     margin: 0 auto;
-    /* overflow: hidden; */
+    overflow: hidden;
     position: relative;
 }
 
@@ -561,7 +561,7 @@ a:hover .search__box__icon {
     justify-content: center;
     width: max-content;
     min-width: 100%;
-    gap: 2rem;
+    gap: 1rem;
 }
 
 .info-box {
@@ -570,11 +570,11 @@ a:hover .search__box__icon {
     flex-direction: column;
     justify-content: space-between;
     flex: 0 1 25rem;
-    height: 16rem;
+    height: 15rem;
     background-color: var(--color-13);
     opacity: 0.4;
     border-radius: 10rem;
-    padding: 2.5rem;
+    padding: 1.5rem 2.5rem;
     gap: 0.5rem;
     margin: 0;
     scroll-snap-align: center;
@@ -583,12 +583,12 @@ a:hover .search__box__icon {
 .info-box.active {
     opacity: 1;
     flex-basis: 35rem;
-    min-height: 20rem;
+    min-height: 18rem;
     box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
 }
 
 .info-box.active .chocolate-name {
-    font-size: 2rem;
+    font-size: 1.5rem;
     font-weight: 600;
     margin: 0.5rem 0;
 }
@@ -602,7 +602,7 @@ a:hover .search__box__icon {
 }
 
 .chocolate-name {
-    font-size: 1.2rem;
+    font-size: 1rem;
     color: var(--color-2);
     margin: 0.5rem 0 0 0;
 }

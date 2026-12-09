@@ -129,7 +129,7 @@
     }
 }
 
-@media only screen and (max-width: 1035px) {
+@media only screen and (max-width: 1050px) {
     /* header - top */
     .header__content__left {
         gap: 0.8rem;
@@ -193,7 +193,7 @@
     }
 }
 
-@media only screen and (max-width: 940px) {
+@media only screen and (max-width: 960px) {
 
     .mobile_menu {
         display: block;
@@ -317,24 +317,29 @@
 
     /* main - Comment Sections */
     .comment__cart {
-        width: 28.5rem;
+        width: 24.5rem;
+        height: 19.5rem;
     }
     .commentcart__cover {
-        width: 28.5rem;
+        width: 24.5rem;
     }
     .comment__content__cart {
         width: 21.5rem;
+        left: 1.5rem;
+        top: 3rem;
     }
     .for-animation-cover {
         width: 21rem;
     }
     .person__comment {
-        width: 90%;
+        width: 92%;
         display: -webkit-box;
         -webkit-box-orient: vertical;
-        -webkit-line-clamp: 3;
-        line-clamp: 2;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
         overflow: hidden;
+        padding-left: 2rem;
+        font-size: 0.7rem;
     }
     .p0 {
         top: -5rem;
@@ -347,6 +352,10 @@
     .p2 {
         bottom: -5rem;
         left: 5rem;
+    }
+    .p3 {
+        top: 6rem;
+        left: 4.5rem;
     }
     .p4 {
         top: -5rem;
