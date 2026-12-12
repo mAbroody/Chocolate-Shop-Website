@@ -246,6 +246,10 @@ body {
     position: relative;
 }
 
+h2 {
+    text-align: center;
+}
+
 
 /* Header - navbar*/
 
@@ -401,7 +405,7 @@ body {
 }
 
 .product-number {
-    font-size: 0.6rem;
+    font-size: 0.55rem;
     color: var(--color-7);
 }
 
@@ -561,7 +565,7 @@ a:hover .search__box__icon {
     justify-content: center;
     width: max-content;
     min-width: 100%;
-    gap: 1rem;
+    gap: 1.5rem;
 }
 
 .info-box {
@@ -581,25 +585,10 @@ a:hover .search__box__icon {
 }
 
 .info-box.active {
-    opacity: 1;
-    flex-basis: 35rem;
-    min-height: 18rem;
-    box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
-}
-
-.info-box.active .chocolate-name {
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin: 0.5rem 0;
-}
-
-.info-box.active .chocolate-price {
-    font-size: 2rem;
-}
-
-.info-box.active .chocolate-score {
-    min-width: 6.5rem;
-}
+        opacity: 1;
+        transform: scale(1.05);
+        box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
+    }
 
 .chocolate-name {
     font-size: 1rem;
@@ -723,7 +712,6 @@ a:hover .search__box__icon {
     justify-content: center;
     gap: 0.5rem;
     margin-top: 2rem;
-    margin-bottom: -1rem;
 }
 
 .category_indicator {
@@ -837,7 +825,15 @@ a:hover .search__box__icon {
 }
 
 .container_viewport {
-    overflow: hidden;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.container_viewport::-webkit-scrollbar {
+    display: none;
 }
 
 .offers__info {
@@ -852,7 +848,7 @@ a:hover .search__box__icon {
     margin-left: 0.6rem;
 }
 
-.title-offers {
+.title_offers {
     color: var(--color-14);
     font-size: 2.2rem;
     font-weight: 600;
@@ -1263,7 +1259,7 @@ a:hover .search__box__icon {
     z-index: 6;
 }
 .p5 {
-    top: 30%;
+    bottom: 50%;
     right: -15rem;
 }
 .p6 {
@@ -1294,12 +1290,12 @@ a:hover .search__box__icon {
     z-index: 0;
 }
 
-.decorative__topleft_item.second-layout {
+.decorative__topleft_item.second_layout {
     top: -3.75rem;
     left: -3.75rem;
 }
 
-.decorative__rightbottom_item.second-layout {
+.decorative__rightbottom_item.second_layout {
     right: -3.75rem;
     bottom: -3.75rem;
 }
