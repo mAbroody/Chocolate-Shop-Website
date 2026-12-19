@@ -19,16 +19,16 @@ Currently under development.
 
 - HTML structure
 - Desktop layout
+- Responsive design
 
 
 ### In Progress
 
-- Responsive design
+- JavaScript interactions
 
 
 ### Planned
 
-- JavaScript interactions
 - Additional pages
 - Final optimization
 

@@ -10,6 +10,13 @@
     }
 }
 
+@media only screen and (max-width: 1320px) {
+    /* hero section */
+    .chocolate-name {
+        font-size: 1rem;
+    }
+}
+
 @media only screen and (max-width: 1260px) {
     /* header - gallery */
     .info-box {
@@ -528,6 +535,21 @@
     .askbox:nth-child(4) {
         display: none;
     }
+    
+    /* footer */
+    .footer__content__container {
+        margin: 0 1rem;
+    }
+    .logo-footer {
+        width: 4rem;
+    }
+    .footer__culomn__title {
+        font-weight: 500;
+        font-size: 1rem;
+    }
+    .footer__culomn__text {
+        font-size: 0.8rem;
+    }
 }
 
 @media only screen and (max-width: 660px) {
@@ -575,10 +597,6 @@
     }
     .indicators {
         margin: 0 auto;
-    }
-    /* footer */
-    .footer__content__container {
-        margin: 0 1rem;
     }
 }
 
@@ -746,18 +764,6 @@
     .p6 {
         right: 3rem;
         bottom: -4rem;
-    }
-
-    /* footer */
-    .logo-footer {
-        width: 4rem;
-    }
-    .footer__culomn__title {
-        font-weight: 500;
-        font-size: 1rem;
-    }
-    .footer__culomn__text {
-        font-size: 0.8rem;
     }
 }
 

@@ -224,6 +224,7 @@ body {
     --color-7: #F5F5F5;
     --color-14: #FAF1E5;
     --color-2: #E8DED5;
+    --color-18: #DCD6D5;
     --color-15: #D8C8B8;
     --color-16: #C5AC95;
     --color-1: #897874;
@@ -231,6 +232,7 @@ body {
     --color-10: #4E342E;
     --color-4: #462D16;
     --color-6: #34231F;
+    --color-17: #646464;
     --color-9: #2E2E2E;
     --color-11: #271A17;
     --color-13: #1C1209;
@@ -239,7 +241,6 @@ body {
 }
 
 .container {
-    /* max-width: 100rem; */
     padding: 0 3.5rem;
     margin: 0 auto;
     overflow: hidden;
@@ -251,7 +252,7 @@ h2 {
 }
 
 
-/* Header - navbar*/
+/* Header - navbar */
 
 
 .header__top {
@@ -396,10 +397,10 @@ h2 {
     border-radius: 1rem;
     position: absolute;
     background-color: var(--color-3);
-    display: flex;
     align-items: center;
     justify-content: center;
     padding-top: 1px;
+    display: none;
 }
 
 .product-number {
@@ -412,6 +413,10 @@ h2 {
 }
 
 .profile_menu {
+    display: none;
+}
+.profile_menu.active {
+    display: block;
     position: absolute;
     background-color: var(--color-10);
     border-radius: 5px;
@@ -471,7 +476,10 @@ h2 {
     }
 
 
+
 /* header - main content */
+
+
 
 .header__bottom {
     padding: 5rem 0;
@@ -514,7 +522,7 @@ h2 {
     filter: brightness(0.5);
     transform: translateY(var(--move-y));
     transition: 
-        transform 0.3s ease, 
+        transform 0.1s ease, 
         filter 0.3s ease;
     width: 12.5rem;
     height: 22.5rem;
@@ -523,9 +531,6 @@ h2 {
 }
 .gallery-item:hover {
     transform: translateY(calc(var(--move-y) - 1rem));
-}
-.gallery-item.active {
-    filter: brightness(1) drop-shadow(0 0.5rem 1rem rgba(3, 3, 3, 0.8));
 }
 
 .gallery-item:nth-child(1) {
@@ -543,6 +548,7 @@ h2 {
 .gallery-item:nth-child(4) {
     --move-y: -5rem;
     z-index: 4;
+    filter: brightness(1) drop-shadow(0 0.5rem 1rem rgba(3, 3, 3, 0.8));
 }
 .gallery-item:nth-child(5) {
     --move-y: -3rem;
@@ -557,10 +563,11 @@ h2 {
     z-index: 1;
 }
 
-.gallery-item_images {
+.gallery-item img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform 10s ease-in-out;
 }
 
 .chocolate-info-wrapper {
@@ -576,7 +583,7 @@ h2 {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1.5rem;
+    gap: 1rem;
     margin-top: -4rem;
     width: 100%;
     min-width: 0;
@@ -585,7 +592,7 @@ h2 {
 .infobox__viewport {
     flex: 1;
     min-width: 0;
-    max-width: 96rem;
+    max-width: 75rem;
     width: 100%;
     overflow-x: auto;
     padding: 2rem 0;
@@ -605,7 +612,7 @@ h2 {
     justify-content: center;
     width: max-content;
     min-width: 100%;
-    gap: 1.5rem;
+    gap: 2rem;
 }
 
 .info-box {
@@ -622,16 +629,24 @@ h2 {
     gap: 0.5rem;
     margin: 0;
     scroll-snap-align: center;
+    max-width: 23rem;
+}
+
+.info-box:nth-child(4),
+.info-box:nth-child(5),
+.info-box:nth-child(6),
+.info-box:nth-child(7) {
+    display: none;
 }
 
 .info-box.active {
-        opacity: 1;
-        transform: scale(1.05);
-        box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
-    }
+    opacity: 1;
+    transform: scale(1.1);
+    box-shadow: 0 0 1rem 0.3rem rgba(14, 13, 13, 0.5);
+}
 
 .chocolate-name {
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: var(--color-2);
     margin: 0.5rem 0 0 0;
 }
@@ -685,7 +700,6 @@ h2 {
     display: flex;
     justify-content: center;
     gap: 0.5rem;
-    margin: -0.5rem auto;
 }
 
 .indicator {
@@ -696,7 +710,7 @@ h2 {
     transition: all 0.3s ease;
 }
 
-.indicator:nth-child(4) {
+.indicator.active {
     width: 2rem;
     background-color: #B29172;
 }
@@ -706,13 +720,14 @@ h2 {
 /* main content - header */
 
 
+
 .main__navbar {
     width: 100%;
     background-color: var(--color-15);
     padding: 2rem;
 }
 
-.category {
+#category {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -768,7 +783,9 @@ h2 {
 }
 
 
+
 /* services section */ 
+
 
 
 .services_section {
@@ -849,7 +866,9 @@ h2 {
 }
 
 
+
 /* offers section */
+
 
 
 .offers__section {
@@ -1026,6 +1045,8 @@ h2 {
 
 
 /* main content - Top Selling Section */
+
+
 
 
 .top_selling_section {
@@ -1244,7 +1265,9 @@ h2 {
 }
 
 
+
 /* main content - Comment Sections */
+
 
 
 .comments__section {
@@ -1561,6 +1584,7 @@ h2 {
 /* main content - F&Qs section */
 
 
+
 .FAQs__section {
     margin: 3rem 0 8rem 0;
     display: flex;
@@ -1640,7 +1664,9 @@ h2 {
 }
 
 
+
 /* footer content */
+
 
 
 .footer__content {
@@ -1701,6 +1727,8 @@ h2 {
 
 /* footer - end */
 
+
+
 .footer__end {
     background-color: var(--color-16);
     padding: 1rem 0;
@@ -1712,6 +1740,7 @@ h2 {
     color: var(--color-13);
     margin: 0;
 }
+
 
 
 
