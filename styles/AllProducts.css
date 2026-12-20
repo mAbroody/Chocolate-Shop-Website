@@ -1,0 +1,7 @@
+.header__content__Menu a:nth-child(1) {
+    color: var(--color-8);
+
+}
+.header__content__Menu a:nth-child(2) {
+    color: var(--color-5);
+}

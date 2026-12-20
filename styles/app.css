@@ -221,12 +221,14 @@ body {
 
 :root {
     --color-3: #B83232;
+    --color-19: #DBAB5B;
     --color-7: #F5F5F5;
     --color-14: #FAF1E5;
     --color-2: #E8DED5;
     --color-18: #DCD6D5;
     --color-15: #D8C8B8;
     --color-16: #C5AC95;
+    --color-20: #A69996;
     --color-1: #897874;
     --color-8: #6B5651;
     --color-10: #4E342E;
@@ -353,7 +355,7 @@ h2 {
     transform: scale(1.1);
 }
 
-.header__content__Menu a:nth-child(1){
+.header__content__Menu a:first-child(1){
     color: var(--color-5);
 }
 

@@ -1,3 +1,11 @@
+.header__content__Menu a:nth-child(1) {
+    color: var(--color-8);
+
+}
+.header__content__Menu a:nth-child(3) {
+    color: var(--color-5);
+}
+
 .page_way {
     width: 100%;
     display: flex;
